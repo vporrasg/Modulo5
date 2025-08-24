@@ -11,3 +11,8 @@ REPORT_GAS=true npx hardhat test
 npx hardhat node
 npx hardhat ignition deploy ./ignition/modules/Lock.ts
 ```
+
+
+
+npx hardhat node --port 8546
+npx hardhat run scripts/deploy.ts --network localhost
